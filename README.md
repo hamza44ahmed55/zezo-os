@@ -1,3 +1,19 @@
 # zezo-os
-## i cant put the iso fill here its too large lager than 25 mb
-## you still can dawenlode it from here: https://drive.google.com/file/d/1WY-23Tym_gzbTmGbUF4v95e8VteyT_H5/view?usp=drive_link
+
+An operating system image project, distributed as an ISO.
+
+**The ISO is not published yet.** It is larger than the 25 MB file limit in a repository, so it belongs in a GitHub Release. Until that release exists, there is nothing to download, and the old Google Drive link is dead.
+
+## Status
+
+- [ ] ISO uploaded to a GitHub Release
+- [ ] One screenshot of the system running
+- [ ] A line on what it is built on
+
+The base and the build steps are not described here yet, because I will not write a description that the release cannot back up.
+
+## Running it, once the release is up
+
+1. Download the ISO from the Releases page.
+2. Write it to a USB stick, or attach it to a virtual machine.
+3. Boot from it.
